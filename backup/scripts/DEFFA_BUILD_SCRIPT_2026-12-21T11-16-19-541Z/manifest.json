@@ -1,0 +1,301 @@
+{
+  "format": "deffa-script-backup-v2",
+  "fileName": "DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z.zip",
+  "size": 41177550,
+  "partSize": 716800,
+  "parts": 58,
+  "files": [
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0001.bin",
+      "size": 716800,
+      "sha": "3bf003d9c2bba59407a869326305946dd4a180a1"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0002.bin",
+      "size": 716800,
+      "sha": "38275c69e732c02cbc7c3dbeb084fa2015be46be"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0003.bin",
+      "size": 716800,
+      "sha": "709f30aead185fe94c6be93449a7df69e24c08eb"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0004.bin",
+      "size": 716800,
+      "sha": "b38e44cd6fcf6ac14155d76795ad6cfa9d8e4a5b"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0005.bin",
+      "size": 716800,
+      "sha": "8d558f8db6016966cad2b72e4089a442b327b685"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0006.bin",
+      "size": 716800,
+      "sha": "f77e1f436bfcb6c72b6d8d54b653969d15e2aec1"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0007.bin",
+      "size": 716800,
+      "sha": "46e61e1a51a1b9ff15dd588c0fbed03173ddd056"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0008.bin",
+      "size": 716800,
+      "sha": "004170814aa387847c1f1665862c831c0e9e8216"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0009.bin",
+      "size": 716800,
+      "sha": "95514c2356d9d86271c07353e6ebd1562f5fdcc0"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0010.bin",
+      "size": 716800,
+      "sha": "c446de75f244afc95e92efa9669fe6cc4c215013"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0011.bin",
+      "size": 716800,
+      "sha": "8d148f70d1eb13fdf31735f6bd06a2e5646d2785"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0012.bin",
+      "size": 716800,
+      "sha": "6914b5ed91cc307e5d6080403838bdad1a97cefc"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0013.bin",
+      "size": 716800,
+      "sha": "491a09f2497e4e9ba9818fb784c3bb16e7bd6b3e"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0014.bin",
+      "size": 716800,
+      "sha": "7ac506af905daa23032692ef48826321c55f19c9"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0015.bin",
+      "size": 716800,
+      "sha": "9ea0d45bbcc77b8e746e6af418912bda117f72d9"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0016.bin",
+      "size": 716800,
+      "sha": "168cfd765126e76aa9f035f772babfd06398f6ba"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0017.bin",
+      "size": 716800,
+      "sha": "bd45a204eeba236fc5302c16418cc98cdca4bac6"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0018.bin",
+      "size": 716800,
+      "sha": "bc640bf7d2180629e557618dd291537b994d4bf7"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0019.bin",
+      "size": 716800,
+      "sha": "582cd50d92fa6d3388141b2906e28aad540fde4d"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0020.bin",
+      "size": 716800,
+      "sha": "b2d5f23a653af1cb955f28dda7c94c6e115e279c"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0021.bin",
+      "size": 716800,
+      "sha": "9e1a925bceac7af556dcb863d4a8605c2c3dc1ba"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0022.bin",
+      "size": 716800,
+      "sha": "93fe0c8b6c1ce44102b80b076815a5c8ffc0f6cb"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0023.bin",
+      "size": 716800,
+      "sha": "dc6b12da4246ba1b21fedbcd86983fb230760a17"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0024.bin",
+      "size": 716800,
+      "sha": "bb9cefbfa2387124817ee5d2d3fdf82984b5376e"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0025.bin",
+      "size": 716800,
+      "sha": "97b7cce44613a2a059fc1e0252d97a7712d6d95e"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0026.bin",
+      "size": 716800,
+      "sha": "1dcf4bfdb9d15c8fdd1b67b4b91411a58b3cd141"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0027.bin",
+      "size": 716800,
+      "sha": "f781cdf7488f1c75452b1824ae441f1bad8f6eb3"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0028.bin",
+      "size": 716800,
+      "sha": "9e8a24e2568bf80a017d1dc4d306fd9e8c7b5c55"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0029.bin",
+      "size": 716800,
+      "sha": "0efe006a1d926379f7b2efec3de19737761d58d0"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0030.bin",
+      "size": 716800,
+      "sha": "77093542cf064b601ede1f61b3099a48aebc1246"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0031.bin",
+      "size": 716800,
+      "sha": "21c2ece5b39d125c0497e5e000633b187fc32478"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0032.bin",
+      "size": 716800,
+      "sha": "4505d0f9ba561d1ff6fd02360c18c78a8362d3ae"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0033.bin",
+      "size": 716800,
+      "sha": "c2125d5cfcc12c065b3ecacfa8d5120e4fc291d5"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0034.bin",
+      "size": 716800,
+      "sha": "3af89ecab844d45617fcdb5f9132e06ff100a211"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0035.bin",
+      "size": 716800,
+      "sha": "04a663877a9dc3072e0ecb21f96c7ce0385f438a"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0036.bin",
+      "size": 716800,
+      "sha": "97ff50d70ffdb7587cc213003b1c6be6f907c7a8"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0037.bin",
+      "size": 716800,
+      "sha": "8f9a02848c88a51996527dab54e6a47c4dff3227"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0038.bin",
+      "size": 716800,
+      "sha": "762da0cf4462fbc3dd125f4af58b56e30a964d32"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0039.bin",
+      "size": 716800,
+      "sha": "a74c23ea67fa250783af18397d755f4112fefa35"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0040.bin",
+      "size": 716800,
+      "sha": "482df5e7684d72cc54026d285fde1551c9a0e39d"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0041.bin",
+      "size": 716800,
+      "sha": "8265dafc6f8ce44b789d8c7c6c38064bfb6b6d17"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0042.bin",
+      "size": 716800,
+      "sha": "c96429a85fa2b44d934b7143052a0b0156a79beb"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0043.bin",
+      "size": 716800,
+      "sha": "873f244e5cf1c6ccf17e651a918d2498a0db2540"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0044.bin",
+      "size": 716800,
+      "sha": "ca4a3ac16f83110efc877883cd1a52ecab0ca97a"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0045.bin",
+      "size": 716800,
+      "sha": "b8dc268925ea7605f8217fa4b756d802e62103dc"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0046.bin",
+      "size": 716800,
+      "sha": "d80345935391384ed7a92bd8af4ec4996c999e56"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0047.bin",
+      "size": 716800,
+      "sha": "1bc3e0e555d61165dffc3dcb2d898bfad8b71e4a"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0048.bin",
+      "size": 716800,
+      "sha": "a08b8b59abbe9139959c00186d2f14ec192ec4f2"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0049.bin",
+      "size": 716800,
+      "sha": "c2cc708192992cd9381a15534355bfed1d4f2188"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0050.bin",
+      "size": 716800,
+      "sha": "3d243d6983e2819ed5fb495ffb828f8a0e60f19c"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0051.bin",
+      "size": 716800,
+      "sha": "7486bec0f50f7330afe75a361a03879ee71818a7"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0052.bin",
+      "size": 716800,
+      "sha": "02b721a3041a6b7fb0a1aaf04878eb331b65302b"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0053.bin",
+      "size": 716800,
+      "sha": "7a281c39b3e0ed567e7c9fc1dbfb80ca07f12458"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0054.bin",
+      "size": 716800,
+      "sha": "2d1933261a91aac6fc7a59f1ca07b7b9bc7a4278"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0055.bin",
+      "size": 716800,
+      "sha": "ee9daa05ec2ab198746f9ae9f7c76876d89bc50a"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0056.bin",
+      "size": 716800,
+      "sha": "0e93410b298c2765e776e9058f8149fc1be64361"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0057.bin",
+      "size": 716800,
+      "sha": "1ec6c8b152855f885fd7cf9c9b5b5f848b6bb311"
+    },
+    {
+      "file": "backup/scripts/DEFFA_BUILD_SCRIPT_2026-12-21T11-16-19-541Z/part-0058.bin",
+      "size": 319950,
+      "sha": "ac76daae84c5468f2c320a5b78258abd16a49c00"
+    }
+  ],
+  "createdAt": "2026-12-21T11:22:41.377Z",
+  "note": "Concatenate parts in numeric order to reconstruct the original ZIP."
+}
